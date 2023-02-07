@@ -3,6 +3,20 @@ Welcome to the Ham-Fisted-2.0 wiki!
 ***
 
 # Changelog
+## 2.0.09
+Added rope bridges to "Trio."
+Changed layout of "Trio."
+## 2.0.08
+Added dead zone for controllers.
+Added smoke trail for when a player is hit.
+Added new terrace level.
+Added physics based ropes to boxing ring.
+Changed hit detection.
+Fixed winner being incorrect on time out.
+## 2.0.07
+Replaced game logo.
+Added a general GUI.
+Wind-up charge no longer depends on direction.
 ## 2.0.06a
 Small changes to the spawning mechanic.
 ## 2.0.06
