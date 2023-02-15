@@ -3,6 +3,14 @@ Welcome to the Ham-Fisted-2.0 wiki!
 ***
 
 # Changelog
+## 2.0.10
+* Added shields.
+* Added a stun effect and mechanic.
+* Added podiums.
+* Retextured windup meter.
+* Retextured the ring.
+* Fixed player ranking.
+* Fixed spawn rotation.
 ## 2.0.09
 * Added rope bridges to "Trio."
 * Changed layout of "Trio."
